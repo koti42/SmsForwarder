@@ -1,0 +1,1 @@
+/Users/mehmet/Desktop/Projeler/SmsForwarder/android/app/build/intermediates/cxx/RelWithDebInfo/68245256/obj/arm64-v8a

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "RNContactsSpec_autolinked_build",
+		"source" : "/Users/mehmet/Desktop/Projeler/SmsForwarder/node_modules/react-native-contacts/android/build/generated/source/codegen/jni"
+	}
+}
